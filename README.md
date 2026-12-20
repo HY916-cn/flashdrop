@@ -9,7 +9,7 @@
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![HTM](https://img.shields.io/badge/HTM-no%20build-EC4899?logo=javascript&logoColor=white)](https://github.com/developit/htm)
 [![Multer](https://img.shields.io/badge/Multer-uploads-FF6C37?logo=node.js&logoColor=white)](https://github.com/expressjs/multer)
-[![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+[![License](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [![Stars](https://img.shields.io/github/stars/HY916-cn/flashdrop?logo=github&label=Stars)](https://github.com/HY916-cn/flashdrop/stargazers)
 [![Forks](https://img.shields.io/github/forks/HY916-cn/flashdrop?logo=github&label=Forks)](https://github.com/HY916-cn/flashdrop/network/members)
@@ -284,6 +284,6 @@ pm2 startup
 
 ## License
 
-本项目基于 [MIT](LICENSE) 协议开源。
+本项目采用 [MITNC-1.0](LICENSE) 协议授权。
 
 2025~2026 ©HaoyuHuang All rights reserved.
